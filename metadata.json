@@ -1,0 +1,6 @@
+{
+  "name": "VoiceSeva",
+  "description": "Voice-first rural India assistant supporting Telugu, Hindi, and English for government schemes, weather updates, emergency contacts, and basic healthcare.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
